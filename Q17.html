@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Power Calculation</title>
+</head>
+<body>
+  <h2>Calculate Power of a Number</h2>
+
+  <input type="number" id="base" placeholder="Enter base">
+  <input type="number" id="exponent" placeholder="Enter exponent">
+  <button onclick="calculatePower()">Calculate</button>
+
+  <p id="result"></p>
+
+  <script>
+    function power(base, exponent) {
+      return base ** exponent; 
+    }
+
+    function calculatePower() {
+      let base = parseFloat(document.getElementById("base").value);
+      let exponent = parseFloat(document.getElementById("exponent").value);
+
+      let result = power(base, exponent);
+
+      document.getElementById("result").innerText = base + " ^ " + exponent + " = " + result;
+    }
+  </script>
+</body>
+</html>

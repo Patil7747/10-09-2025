@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Odd Numbers 1 to 50</title>
+</head>
+<body>
+  <h2>Odd Numbers from 1 to 50:</h2>
+  <div id="output"></div>
+
+  <script>
+    let output = "";
+    for (let i = 1; i <= 50; i++) {
+      if (i % 2 !== 0) {  
+        output += i + "<br>";
+      }
+    }
+    document.getElementById("output").innerHTML = output;
+  </script>
+</body>
+</html>

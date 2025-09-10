@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Sum of Digits</title>
+</head>
+<body>
+  <h2>Find the Sum of Digits</h2>
+
+  <input type="number" id="numInput" placeholder="Enter a number">
+  <button onclick="sumOfDigits()">Find Sum</button>
+
+  <p id="result"></p>
+
+  <script>
+    function sumOfDigits() {
+      let num = Math.abs(document.getElementById("numInput").value); 
+      let sum = 0;
+
+      while (num > 0) {
+        sum += num % 10;   
+        num = Math.floor(num / 10); 
+      }
+
+      document.getElementById("result").innerText = "Sum of Digits: " + sum;
+    }
+  </script>
+</body>
+</html>

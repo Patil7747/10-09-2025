@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Palindrome Checker</title>
+</head>
+<body>
+  <h2>Check Palindrome Number</h2>
+  <label>Enter a number: </label>
+  <input type="number" id="num" />
+  <button onclick="checkPalindrome()">Check</button>
+  <p id="output"></p>
+  <script>
+    function checkPalindrome() {
+      let n = parseInt(document.getElementById("num").value);
+      let original = n;
+      let reversed = 0;
+
+      while (n > 0) {
+        let digit = n % 10;
+        reversed = reversed * 10 + digit;
+        n = Math.floor(n / 10);
+      }
+      if (original === reversed) {
+        document.getElementById("output").innerText = original + " is a Palindrome.";
+      } else {
+        document.getElementById("output").innerText = original + " is NOT a Palindrome.";
+      }
+    }
+  </script>
+</body>
+</html>

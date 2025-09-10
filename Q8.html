@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Digits of a Number</title>
+</head>
+<body>
+  <h2>Print Digits of a Number</h2>
+  <input type="number" id="num" placeholder="Enter a number">
+  <button onclick="printDigits()">Show Digits</button>
+  <p id="result"></p>
+
+  <script>
+    function printDigits() {
+      let n = document.getElementById("num").value;
+      let digits = n.split("").join(" ");
+      document.getElementById("result").innerText = digits;
+    }
+  </script>
+</body>
+</html>

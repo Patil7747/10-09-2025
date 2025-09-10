@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Perfect Number Checker</title>
+</head>
+<body>
+  <h2>Check Perfect Number</h2>
+
+  <input type="number" id="numInput" placeholder="Enter a number">
+  <button onclick="checkPerfect()">Check</button>
+
+  <p id="result"></p>
+
+  <script>
+    function isPerfect(num) {
+      if (num <= 1) return false;
+
+      let sum = 0;
+      for (let i = 1; i <= num / 2; i++) {
+        if (num % i === 0) {
+          sum += i;
+        }
+      }
+
+      return sum === num;
+    }
+
+    function checkPerfect() {
+      let num = parseInt(document.getElementById("numInput").value);
+      let result = isPerfect(num);
+
+      document.getElementById("result").innerText = 
+        result ? num + " is a Perfect Number ✅" : num + " is NOT a Perfect Number ❌";
+    }
+  </script>
+</body>
+</html>

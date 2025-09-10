@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Multiplication Table</title>
+</head>
+<body>
+  <h2>Multiplication Table Generator</h2>
+
+  <input type="number" id="numInput" placeholder="Enter a number">
+  <button onclick="showTable()">Generate Table</button>
+
+  <pre id="result"></pre> 
+
+  <script>
+    function multiplicationTable(num) {
+      let table = "";
+      for (let i = 1; i <= 10; i++) {
+        table += `${num} x ${i} = ${num * i}\n`;
+      }
+      return table;
+    }
+
+    function showTable() {
+      let num = parseInt(document.getElementById("numInput").value);
+      let tableStr = multiplicationTable(num);
+
+      document.getElementById("result").innerText = tableStr;
+    }
+  </script>
+</body>
+</html>
